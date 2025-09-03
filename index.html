@@ -13,15 +13,32 @@
       color: #00334d;
       line-height: 1.6;
     }
+
+    /* Hero section */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80") no-repeat center center/cover;
+      height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
     header {
       background: #0077b6;
       color: white;
-      padding: 20px;
+      padding: 10px;
       text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 10;
     }
     nav a {
       color: white;
@@ -32,6 +49,7 @@
     nav a:hover {
       text-decoration: underline;
     }
+
     .container {
       max-width: 800px;
       margin: 20px auto;
@@ -53,8 +71,8 @@
   </style>
 </head>
 <body>
+
   <header>
-    <h1>🌊 Ocean Blog</h1>
     <nav>
       <a href="#">Home</a>
       <a href="#">Species</a>
@@ -62,8 +80,13 @@
     </nav>
   </header>
 
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>🌊 Welcome to Ocean Blog</h1>
+  </section>
+
   <div class="container">
-    <h2>Welcome to the Ocean!</h2>
+    <h2>Discover the Ocean</h2>
     <p>Here you’ll discover amazing facts about ocean animals and species — from tiny plankton to giant whales.</p>
 
     <h2>🐠 Featured Post: Clownfish</h2>
@@ -76,5 +99,6 @@
   <footer>
     <p>© 2025 Ocean Blog · Made with ❤️ on GitHub Pages</p>
   </footer>
+
 </body>
 </html>
